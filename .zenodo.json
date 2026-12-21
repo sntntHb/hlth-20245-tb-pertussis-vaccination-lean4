@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20245: Common Mucosal Vaccination Strategy for Tuberculosis and Pertussis",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20245: Common Vaccination Strategy for Tuberculosis and Pertussis (Locht, Microbes Infect. 2008)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "tuberculosis",
+    "pertussis",
+    "vaccination",
+    "hlth-20245"
+  ]
+}
