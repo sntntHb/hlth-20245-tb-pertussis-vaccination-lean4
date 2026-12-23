@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20245: Common Mucosal Vaccination Strategy for Tuberculosis and Pertussis",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20245: Common Vaccination Strategy for Tuberculosis and Pertussis (Locht, Microbes Infect. 2008)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20245: Common Mucosal Vaccination Strategy for Tuberculosis and Pertussis",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20245</strong> (Camille Locht, <em>A common vaccination strategy to solve unsolved problems of tuberculosis and pertussis?</em>, <em>Microbes and Infection</em>, 2008, DOI: 10.1016/j.micinf.2008.07.008), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>Common Mucosal Vaccination Strategy for Tuberculosis and Pertussis</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>mucosal_live_attenuated_dual_transmission_reduction</code> shows that for baseline burden <code>I &gt; 0</code> and efficacy <code>e &gt; 0</code>, raising coverage from <code>c0</code> to <code>c1</code> (<code>c0 &lt; c1</code>) cuts residual burden <code>I(1 − e·c0)</code> by exactly <code>I·e·(c1 − c0) &gt; 0</code>; (2) <code>waning_immunity_booster_escape_reduction</code> shows that for independent miss rates <code>r0, r1 ∈ (0, 1)</code>, joint miss rate <code>r0·r1</code> lies strictly below both <code>r0</code> and <code>r1</code>, with reductions <code>r0(1 − r1)</code> and <code>(1 − r0)r1</code>; (3) <code>needle_free_intranasal_delivery_coverage_gain</code> (needle free intranasal delivery coverage gain) establishes <code>B / p1 − B / p0 = (B · (p0 − p1)) / (p0 · p1) ∧ B / p0 &lt; B / p1</code>; (4) <code>tb_pertussis_population_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · g0 i) &lt; finSum (fun i =&gt; N i · g1 i)</code>). A concrete exact-rational witness <code>tb_pertussis_vaccination_witness</code> over <code>RatQ</code> verifies <code>r0 = 1/4, r1 = 1/5</code> satisfying <code>r0·r1 = 1/20 ∧ r0·r1 &lt; r1</code>.</p><p>All proofs are machine-checked in <code>TBPertussisVaccinationResolution.lean</code> (1,183 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20245-tb-pertussis-vaccination-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "pertussis",
     "vaccination",
     "hlth-20245"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.micinf.2008.07.008",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
